@@ -1,0 +1,15 @@
+# Build-/Hilfsartefakte – nicht Teil der Website
+.venv/
+__pycache__/
+*.pyc
+
+# QA-Tooling (Puppeteer, Screenshots)
+.qa/
+
+# WordPress-Mirror (Original-Referenz, nicht deployen)
+www.alexandrava.de/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
